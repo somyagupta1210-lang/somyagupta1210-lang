@@ -15,7 +15,40 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-I am a python DSA learner and followed to learning MERN stack devlopment<br>after that and learning about data science with genreative AI . basicslly i am on my learning period.<br>
+## Hey there! I'm Somya Gupta 👋
+
+💙 A curious mind, an AI/ML enthusiast, and a developer who loves turning ideas into reality.
+
+I'm currently pursuing **B.Tech in Artificial Intelligence & Machine Learning** and exploring the exciting intersection of AI, Data Science, and Software Development.
+
+I believe the best way to learn something is to build it, break it, fix it, and build it even better. That's exactly how I approach technology!
+
+### 🚀 What I'm Exploring
+- 🤖 Artificial Intelligence & Machine Learning
+- 📊 Data Science & Data Analytics
+- 🧠 Generative AI, LLMs & RAG
+- 💻 Full-Stack Development
+- 🐍 Python & Problem Solving
+
+### 🛠️ Currently Building & Learning
+- NeuroScan AI – AI-powered Brain Tumor Detection
+- GestureAI – Intelligent Hand Gesture Recognition
+- Exploring real-world applications of Generative AI.
+- Strengthening my development and problem-solving skills.
+
+### 🌱 A Little More About Me
+- ✨ I love learning things that challenge my thinking.
+- 💡 I enjoy transforming creative ideas into practical projects.
+- 📚 Always curious, always experimenting, always improving.
+- 🎯 Working towards becoming an AI Engineer.
+
+### 💬 My Philosophy
+*"Dream big, stay curious, write code, make mistakes, learn, and repeat."*
+
+### 🤝 Let's Connect!
+I'm always open to connecting with developers, exchanging ideas, collaborating on projects, and exploring new opportunities.
+
+**Let's build something meaningful together!** 💙
 
 
 ## 🌐 Socials:
