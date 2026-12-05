@@ -28,7 +28,9 @@ I am a python DSA learner and followed to learning MERN stack devlopment<br>afte
 
 !## 📊 GitHub Statistics
 
-![GitHub Stats](https://ghstats.dev/api/card?username=somyagupta1210-lang&theme=tokyonight)[GitHub Streak](https://streak-stats.demolab.com/?user=somyagupta1210-lang&theme=tokyonight)](https://github-readme-stats.vercel.app/api?username=somyagupta1210-lang&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+## 🔥 90 Days GitHub Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=somyagupta1210-lang&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://github-readme-stats.vercel.app/api?username=somyagupta1210-lang&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=somyagupta1210-lang&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=somyagupta1210-lang&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
